@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="sv"><head><meta charset="utf-8"><title>Nyårsmeny – huvudrätt</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:radial-gradient(ellipse at 50% -10%,#16204a 0%,#0d1430 40%,#05070f 100%);color:#fff8e9;font-family:Inter,'DejaVu Sans',sans-serif}
+.spark{position:fixed;color:#f6e2a8;pointer-events:none;z-index:0}
+.wrap{position:relative;z-index:1;padding:28px 38px 30px;height:1080px;display:flex;flex-direction:column;gap:18px}
+header{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid rgba(232,195,106,.4);padding-bottom:12px}
+h1{font-family:'Cormorant Garamond','Noto Serif',serif;font-size:66px;line-height:1;color:#f6e2a8;font-weight:600}
+.greet{font-size:21px;letter-spacing:.25em;text-transform:uppercase;color:#e8c36a}
+.grid{flex:1;min-height:0;display:grid;grid-template-columns:1.22fr 1fr 1fr;gap:18px}
+.col{display:flex;flex-direction:column;gap:18px;min-height:0}
+.card{background:rgba(20,28,58,.92);border:1px solid rgba(232,195,106,.38);border-radius:18px;padding:18px 23px;overflow:hidden}
+.grow{flex:1}
+h2{font-family:'Cormorant Garamond','Noto Serif',serif;font-size:43px;line-height:1.05;color:#f6e2a8;font-weight:600;margin-bottom:12px}
+h2 span{color:#e8c36a;margin-right:9px}
+.ing{font-size:22px;line-height:1.35;color:#f3e5c3;padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid rgba(232,195,106,.25)}
+.ing b,.gold{color:#f6d98e;font-weight:600}
+ol{list-style:none;counter-reset:s;font-size:24px;line-height:1.23}
+ol li{counter-increment:s;position:relative;padding:0 0 0 43px;margin:0 0 9px}
+ol li:last-child{margin-bottom:0}
+ol li:before{content:counter(s);position:absolute;left:0;top:-1px;width:31px;height:31px;border:1.5px solid #e8c36a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:#f6e2a8;font-weight:600}
+.meat ol{font-size:24px}
+.meat ol li{margin-bottom:12px}
+.note{font-size:21px;line-height:1.3;color:#d8d0bb;margin-bottom:12px}
+.tip{margin-top:15px;background:rgba(232,195,106,.15);border-left:4px solid #e8c36a;padding:12px 15px;font-size:24px;line-height:1.3;border-radius:0 10px 10px 0}
+p{font-size:24px;line-height:1.3}
+ul{list-style:none;font-size:23px;line-height:1.23}
+ul.plate li{position:relative;padding-left:27px;margin-bottom:8px}
+ul.plate li:last-child{margin-bottom:0}
+ul.plate li:before{content:'✦';position:absolute;left:0;color:#e8c36a;font-size:16px;top:2px}
+.warn{margin-top:12px;color:#f6d98e;font-size:23px;line-height:1.3;font-weight:600}
+
+.col:nth-child(2) .card{padding-top:14px;padding-bottom:14px}
+.col:nth-child(2) h2{font-size:39px;margin-bottom:8px}
+.col:nth-child(2) .note{margin-bottom:8px}
+.col:nth-child(2) ol li{margin-bottom:6px}
+.col:nth-child(2) .warn{margin-top:8px}
+</style></head>
+<body>
+<div id="sp"></div>
+<div class="wrap">
+<header><h1>Nyårsmeny – huvudrätt</h1><div class="greet">Gott nytt år ✦ 2027</div></header>
+<div class="grid">
+ <div class="col">
+  <section class="card grow meat">
+   <h2><span>5</span>Smöröst ryggbiff</h2>
+   <div class="ing">600 g ryggbiff (två biffar à 300 g) · 30 g smör · 2 vitlöksklyftor · 4 kvistar timjan · 2 kvistar rosmarin · 1 msk rapsolja · salt och svartpeppar</div>
+   <ol>
+    <li>Ta fram köttet cirka 30 minuter före stekning.</li>
+    <li>Torka av köttet ordentligt med hushållspapper.</li>
+    <li>Salta på båda sidor.</li>
+    <li>Hetta upp en rejäl stekpanna med rapsolja.</li>
+    <li>Börja med att bryna fettkappan om sådan finns.</li>
+    <li>Stek på hög värme cirka 2 minuter per sida, tills köttet fått en ordentlig stekyta.</li>
+    <li>Sänk värmen till medelvärme.</li>
+    <li>Tillsätt smör, lätt krossade vitlöksklyftor, timjan och rosmarin.</li>
+    <li>Luta stekpannan och ös köttet kontinuerligt med det skummande smöret.</li>
+    <li>Kontrollera innertemperaturen med stektermometer.</li>
+    <li>Låt köttet vila i 5–8 minuter innan du skär upp det.</li>
+    <li>Avsluta med svartpeppar och lite flingsalt.</li>
+   </ol>
+   <div class="tip"><b>Medium rare:</b> ta av köttet vid cirka <b>52–53 °C</b>, vila <b>5–8 min</b>. Efter vila 54–56 °C. Temperaturen är viktigare än tiden.</div>
+  </section>
+ </div>
+ <div class="col">
+  <section class="card">
+   <h2><span>2</span>Krispig potatisterrin</h2>
+   <div class="note">Tillagningen av terrinen: gjort igår.</div>
+   <ol>
+    <li>Ta ur den kalla terrinen ur formen.</li>
+    <li>Skär fyra jämna rektangulära bitar.</li>
+    <li>Pensla med smält smör.</li>
+    <li>Rosta på en förvärmd plåt i <b>225 °C i 20–25 minuter</b>.</li>
+    <li>Vänd försiktigt efter halva tiden.</li>
+   </ol>
+  </section>
+  <section class="card">
+   <h2><span>3</span>Rödvinssås</h2>
+   <div class="note">Fram till sista smöret: gjort igår.</div>
+   <ol>
+    <li>Värm rödvinssåsen.</li>
+    <li>Smaka av med salt och svartpeppar.</li>
+    <li>Precis före servering: ta kastrullen från värmen och vispa ner <b>25 g kallt smör</b> i små kuber.</li>
+   </ol>
+   <div class="warn">Låt inte såsen koka efter att du vispat ner smöret.</div>
+  </section>
+  <section class="card grow">
+   <h2><span>4</span>Timjanssmör</h2>
+   <div class="note">Tillagningen av timjanssmöret: gjort igår.</div>
+   <p>Skär <b>två tjocka skivor</b> vid servering och lägg ovanpå köttet.</p>
+  </section>
+ </div>
+ <div class="col">
+  <section class="card">
+   <h2><span>6</span>Vitlöksstekt haricots verts</h2>
+   <div class="ing">200 g haricots verts · 15 g smör · 1 vitlöksklyfta · 1 tsk citronsaft · flingsalt · svartpeppar</div>
+   <div class="note">Förkokt: ansa, koka i saltat vatten 3–4 min, spola kallt och låt rinna av.</div>
+   <ol>
+    <li>Smält smöret i en stekpanna.</li>
+    <li>Stek bönorna i <b>2–3 minuter</b>.</li>
+    <li>Tillsätt finhackad vitlök de <b>sista 30 sekunderna</b>.</li>
+    <li>Avsluta med citronsaft, flingsalt och svartpeppar.</li>
+   </ol>
+  </section>
+  <section class="card grow">
+   <h2><span>✦</span>Uppläggning</h2>
+   <div class="note">Använd gärna stora, varma, vita tallrikar.</div>
+   <ul class="plate">
+    <li>Skär ryggbiffen tvärs över muskelfibrerna i cirka 1,5 cm tjocka skivor och lägg dem lätt omlott.</li>
+    <li>Placera två bitar potatisterrin bredvid köttet.</li>
+    <li>Lägg haricots verts i en prydlig bunt.</li>
+    <li>Skeda rödvinssåsen runt köttet så att potatisen behåller sin krispighet.</li>
+    <li>Lägg timjanssmör ovanpå köttet.</li>
+    <li>Avsluta med en liten färsk timjankvist och flingsalt.</li>
+   </ul>
+  </section>
+ </div>
+</div></div>
+<script>
+for(let i=0;i<65;i++){const s=document.createElement('i');s.className='spark';s.textContent=i%4?'·':'✦';s.style.left=Math.random()*1910+'px';s.style.top=Math.random()*1070+'px';s.style.fontSize=(10+Math.random()*15)+'px';s.style.opacity=.3+Math.random()*.5;document.getElementById('sp').appendChild(s)}
+</script>
+</body></html>
